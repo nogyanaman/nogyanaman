@@ -1,7 +1,7 @@
 ### Hey, I'm Naman.
 
 I like building AI & backend tools and contribute to open source. Also, reporting security vulnerabilities.
-Apart from that, I make bots, games, websites, and workflows through automations.
+Apart from that, I make bots, games, websites and workflows through automations.
 
 #### Currently working on
 - **VESTA** — a local Windows assistant for news, charts and desktop workflows.
